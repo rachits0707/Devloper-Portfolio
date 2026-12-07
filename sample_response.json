@@ -1,0 +1,8 @@
+[
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "Example post title",
+    "body": "This is example API response data. Run fetch_api.py to retrieve live demo data."
+  }
+]
